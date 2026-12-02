@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "loader": {
+      "description": "人格 + 模型策略加载器｜01~09 人格 / m: 模型策略",
+      "mode": "primary",
+      "prompt": "{file:./agents/人格/_main-control.txt}",
+      "permissions": {
+        "bash": {
+          "*": "ask"
+        },
+        "edit": "deny"
+      }
+    }
+  }
+}

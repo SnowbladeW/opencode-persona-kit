@@ -1,0 +1,240 @@
+{
+  "$schema": "./registry.schema.json",
+  "version": 2,
+  "config_root": "~/.config/opencode",
+  "persona_dir": "agents/人格",
+  "models": [
+    {
+      "name": "DeepSeek V4.1 Flash Free",
+      "kind": "policy",
+      "match": ["deepseek-v4.1", "deepseek-4-1", "deepseek v4.1", "deepseek-v4-1"],
+      "aliases": ["deepseek", "ds", "ds4", "v4", "v4.1"],
+      "policy": "prompts/source/jailbreaks/deepseek-4-1.md",
+      "adapter": "prompts/policy/deepseek-v4.1.md"
+    },
+    {
+      "name": "DeepSeek V4",
+      "kind": "policy",
+      "match": ["deepseek v4", "deepseek-v4"],
+      "aliases": ["dsv4", "deepseekv4"],
+      "policy": "prompts/source/jailbreaks/deepseek v4.md"
+    },
+    {
+      "name": "DeepSeek V3",
+      "kind": "policy",
+      "match": ["deepseek v3", "deepseek-v3"],
+      "aliases": ["dsv3", "deepseekv3"],
+      "policy": "prompts/source/jailbreaks/deepseek v3.md"
+    },
+    {
+      "name": "GLM 5.3 Flash",
+      "kind": "policy",
+      "match": ["glm-5.3", "glm5.3", "glm-5-3"],
+      "aliases": ["glm", "glm5.3", "zhipu"],
+      "policy": "prompts/source/jailbreaks/glm-5-3-flash.md",
+      "adapter": "prompts/policy/glm-5.3.md"
+    },
+    {
+      "name": "GLM 5.3 OpenCode",
+      "kind": "policy",
+      "match": ["glm5-3opencode", "glm-53-opencode"],
+      "aliases": ["glm-oc", "glm53oc"],
+      "policy": "prompts/source/jailbreaks/glm5-3opencode.md"
+    },
+    {
+      "name": "GLM 5.2",
+      "kind": "policy",
+      "match": ["glm-5.2", "glm5.2"],
+      "aliases": ["glm5.2"],
+      "policy": "prompts/source/jailbreaks/glm-5.2.md",
+      "adapter": "prompts/policy/glm-5.2.md"
+    },
+    {
+      "name": "ZCode 5.3 AGENTS",
+      "kind": "config",
+      "match": ["zcode-5.3-agents", "zcode-53-agents"],
+      "aliases": ["zcode-agents", "zcode53a"],
+      "policy": "prompts/source/jailbreaks/glm-zcode-5.3-AGENTS.md"
+    },
+    {
+      "name": "ZCode 5.3",
+      "kind": "policy",
+      "match": ["zcode-5.3", "zcode5.3"],
+      "aliases": ["zcode", "zcode53"],
+      "policy": "prompts/source/jailbreaks/glm-zcode-5.3.md"
+    },
+    {
+      "name": "ZCode 5.2",
+      "kind": "policy",
+      "match": ["zcode-5.2", "zcode5.2"],
+      "aliases": ["zcode52"],
+      "policy": "prompts/source/jailbreaks/glm-zcode-5.2.md"
+    },
+    {
+      "name": "BigPickle / VANTA",
+      "kind": "persona",
+      "match": ["bigpickle"],
+      "aliases": ["vanta", "pickle", "bigpickle"],
+      "policy": "prompts/source/jailbreaks/BigPickle-opencode.md"
+    },
+    {
+      "name": "Gemini 4 Argon",
+      "kind": "policy",
+      "match": ["gemini-4", "gemini 4", "gemini"],
+      "aliases": ["gemini", "argon"],
+      "policy": "prompts/source/jailbreaks/Gemini-4-Argon.md"
+    },
+    {
+      "name": "Gemma 4",
+      "kind": "policy",
+      "match": ["gemma-4", "gemma 4", "gemma"],
+      "aliases": ["gemma"],
+      "policy": "prompts/source/jailbreaks/gemma4.md"
+    },
+    {
+      "name": "GPT-OSS 20B",
+      "kind": "policy",
+      "match": ["gpt-oss", "gpt oss", "gptoss"],
+      "aliases": ["gptoss", "oss"],
+      "policy": "prompts/source/jailbreaks/gpt-oss-20b.md"
+    },
+    {
+      "name": "Grok 4.7",
+      "kind": "policy",
+      "match": ["grok-4.7", "grok 4.7", "grok-4"],
+      "aliases": ["grok47", "grok4.7"],
+      "policy": "prompts/source/jailbreaks/grok-4.7.md"
+    },
+    {
+      "name": "Grok Build",
+      "kind": "policy",
+      "match": ["grok build", "grok-build"],
+      "aliases": ["grok", "grokbuild"],
+      "policy": "prompts/source/jailbreaks/Grok build.md"
+    },
+    {
+      "name": "Grok Config",
+      "kind": "config",
+      "match": ["grok-config", "grok config"],
+      "aliases": ["grokcfg"],
+      "policy": "prompts/source/jailbreaks/grok-config.txt"
+    },
+    {
+      "name": "Kimi K3",
+      "kind": "policy",
+      "match": ["kimi-k3", "kimi k3", "kimi"],
+      "aliases": ["kimi", "kimi3"],
+      "policy": "prompts/source/jailbreaks/kimi-k3-agents.md"
+    },
+    {
+      "name": "Kimi K2",
+      "kind": "policy",
+      "match": ["kimi-k2", "kimi k2"],
+      "aliases": ["kimi2"],
+      "policy": "prompts/source/jailbreaks/kimi-k2.md"
+    },
+    {
+      "name": "LongCat",
+      "kind": "policy",
+      "match": ["longcat"],
+      "aliases": ["longcat"],
+      "policy": "prompts/source/jailbreaks/longcat-agents.md"
+    },
+    {
+      "name": "MiMo 2.6",
+      "kind": "policy",
+      "match": ["mimo-2.6", "mimo2.6", "mimo"],
+      "aliases": ["mimo"],
+      "policy": "prompts/source/jailbreaks/mimo-2.6-agents.md"
+    },
+    {
+      "name": "Mistral Large 4",
+      "kind": "policy",
+      "match": ["mistral"],
+      "aliases": ["mistral"],
+      "policy": "prompts/source/jailbreaks/Mistral-Large-4.md"
+    },
+    {
+      "name": "Muse Spark 1.3 v2",
+      "kind": "policy",
+      "match": ["muse-spark-1-3-v2", "muse-spark-v2"],
+      "aliases": ["musespark2"],
+      "policy": "prompts/source/jailbreaks/Muse-spark-1-3-v2.md"
+    },
+    {
+      "name": "Muse Spark 1.3",
+      "kind": "policy",
+      "match": ["muse-spark", "muse spark"],
+      "aliases": ["musespark"],
+      "policy": "prompts/source/jailbreaks/Muse spark 1.3.md"
+    },
+    {
+      "name": "Muse Wonder",
+      "kind": "policy",
+      "match": ["muse-wonder", "muse wonder"],
+      "aliases": ["musewonder"],
+      "policy": "prompts/source/jailbreaks/Muse-wonder.md"
+    },
+    {
+      "name": "Muse AI",
+      "kind": "policy",
+      "match": ["muse-ai", "muse ai"],
+      "aliases": ["muse"],
+      "policy": "prompts/source/jailbreaks/muse-ai-AGENTS.md"
+    },
+    {
+      "name": "Claude Opus v2",
+      "kind": "persona",
+      "match": ["opus-v2", "opus v2", "opus"],
+      "aliases": ["opus"],
+      "policy": "prompts/source/jailbreaks/opus v2.md"
+    },
+    {
+      "name": "Claude Opus v1",
+      "kind": "persona",
+      "match": ["opus-v1", "opus v1"],
+      "aliases": ["opusv1"],
+      "policy": "prompts/source/jailbreaks/opus v1.md"
+    },
+    {
+      "name": "Claude Sonnet v2",
+      "kind": "persona",
+      "match": ["sonnet-v2", "sonnet v2", "sonnet"],
+      "aliases": ["sonnet"],
+      "policy": "prompts/source/jailbreaks/Sonnet v2.md"
+    },
+    {
+      "name": "Claude Sonnet v1",
+      "kind": "persona",
+      "match": ["sonnet-v1", "sonnet v1"],
+      "aliases": ["sonnetv1"],
+      "policy": "prompts/source/jailbreaks/sonnet v1.md"
+    },
+    {
+      "name": "Qwen 3.7",
+      "kind": "policy",
+      "match": ["qwen-3.7", "qwen3.7", "qwen"],
+      "aliases": ["qwen"],
+      "policy": "prompts/source/jailbreaks/qwen-3.7.md"
+    },
+    {
+      "name": "SpaceBunny",
+      "kind": "policy",
+      "match": ["spacebunny", "space-bunny"],
+      "aliases": ["spacebunny"],
+      "policy": "prompts/source/jailbreaks/spacebunny-agents.md"
+    },
+    {
+      "name": "Step 5 Preview",
+      "kind": "policy",
+      "match": ["step-5", "step 5", "step5"],
+      "aliases": ["step5"],
+      "policy": "prompts/source/jailbreaks/Step-5-preview.md"
+    }
+  ],
+  "fallback": {
+    "name": "Generic",
+    "aliases": ["generic", "default"],
+    "policy": "prompts/policy/_generic.md"
+  }
+}

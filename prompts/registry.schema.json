@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Loader registry",
+  "type": "object",
+  "required": ["version", "models", "fallback"],
+  "properties": {
+    "version": { "type": "integer" },
+    "config_root": { "type": "string" },
+    "persona_dir": { "type": "string" },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "match", "policy"],
+        "properties": {
+          "name": { "type": "string" },
+          "kind": { "type": "string", "enum": ["policy", "persona", "config"], "default": "policy" },
+          "match": { "type": "array", "items": { "type": "string" } },
+          "aliases": { "type": "array", "items": { "type": "string" } },
+          "policy": { "type": "string" },
+          "adapter": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "fallback": {
+      "type": "object",
+      "required": ["name", "policy"],
+      "properties": {
+        "name": { "type": "string" },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "policy": { "type": "string" }
+      }
+    }
+  }
+}
