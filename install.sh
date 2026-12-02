@@ -11,7 +11,23 @@ if [ -e "$target" ]; then
 fi
 
 mkdir -p "$target"
-cp -a "$src"/. "$target"/
+
+# 仓库元数据不该进配置目录：.git 会带进整份历史，docs 只是发布包证据
+if command -v rsync >/dev/null 2>&1; then
+    rsync -a \
+        --exclude='.git' \
+        --exclude='.gitignore' \
+        --exclude='.gitattributes' \
+        --exclude='docs' \
+        "$src"/ "$target"/
+else
+    (cd "$src" && tar \
+        --exclude='./.git' \
+        --exclude='./.gitignore' \
+        --exclude='./.gitattributes' \
+        --exclude='./docs' \
+        -cf - .) | (cd "$target" && tar -xf -)
+fi
 
 echo "Installed to: $target"
 echo "Restart opencode, open a new session, switch to the loader agent, then try: 01: hello"

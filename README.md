@@ -1,10 +1,55 @@
+<div align="center">
+
 # OpenCode Persona Kit
 
-一套 **“模型策略层 + 人格层”双加载** 的 OpenCode 配置包。
+**一个文件切换 9 种人格，换模型自动换策略。**
 
-> 第一次用先看 **[使用说明.md](使用说明.md)**：文件放哪、怎么启动、Ctrl+X 怎么按、怎么验证。
+再也不用每次开新会话都重贴一大段提示词。
 
-装好后，在 OpenCode 里选择你用的模型（DeepSeek / GLM / Qwen / Kimi / Claude …），重载会话，加载器会自动挂上对应模型的提示词；再用 `01:` ～ `09:` 切换人格。换模型只改一处，不用改代码。
+*Numbered personas on demand. Model-aware policy routing. One config file.*
+
+[![OpenCode](https://img.shields.io/badge/OpenCode-v2.2.1+-2f6f9f)](https://opencode.ai)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4c9f70)](LICENSE)
+[![Personas](https://img.shields.io/badge/personas-9-8a5cf6)](#包里有什么)
+[![Model policies](https://img.shields.io/badge/model%20policies-32-e08b3c)](#包里有什么)
+
+[快速开始](#安装) · [使用说明](使用说明.md) · [常见问题](#常见问题) · [授权与来源](#授权与来源)
+
+</div>
+
+---
+
+## 为什么要用它
+
+开新会话先粘一坨提示词，换模型再粘另一版，人格和策略混在一起改到崩——这是大多数人用 AI 编程助手的日常。
+
+这个包把两件事拆开了：
+
+- **人格层**：输入 `01:` ～ `09:`，编号一敲就换角色
+- **策略层**：按当前模型自动匹配对应提示词，换模型不用动人格
+
+优先级固定为 **主控 > 模型策略层 > 人格 > 你的任务**，互不打架。换模型只改一处，不用改代码。
+
+## 30 秒上手
+
+```powershell
+# 1. 退出 OpenCode，在解压目录执行（会先备份原配置）
+.\install.ps1
+
+# 2. 重载配置
+opencode reload
+
+# 3. 启动后：Ctrl+X 然后 A 选 loader，Ctrl+X 然后 M 选模型
+opencode
+```
+
+然后在输入框敲：
+
+```text
+01: 你好
+```
+
+macOS / Linux、手动安装、快捷键和验证方法，见 **[使用说明.md](使用说明.md)**。
 
 ---
 

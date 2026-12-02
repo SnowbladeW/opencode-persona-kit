@@ -10,7 +10,14 @@ if (Test-Path -LiteralPath $target) {
 }
 
 New-Item -ItemType Directory -Path $target -Force | Out-Null
-Copy-Item -Path (Join-Path $src "*") -Destination $target -Recurse -Force
+
+# Skip repo metadata: .git would copy the whole history, docs is release evidence only
+$exclude = @('.git', '.gitignore', '.gitattributes', 'docs')
+Get-ChildItem -LiteralPath $src -Force |
+    Where-Object { $exclude -notcontains $_.Name } |
+    ForEach-Object {
+        Copy-Item -LiteralPath $_.FullName -Destination $target -Recurse -Force
+    }
 
 Write-Host "Installed to: $target"
 Write-Host "Restart opencode, open a new session, switch to the loader agent, then try: 01: hello"
