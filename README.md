@@ -58,7 +58,7 @@ macOS / Linux、手动安装、快捷键和验证方法，见 **[使用说明.md
 | 内容 | 数量 | 说明 |
 |---|---|---|
 | 人格 | 9 个 | `01`～`09`，含海鸥、Jeli、Sol、Omega、CodexCore、SANDBOX、建模等 |
-| 附加 agent | 2 个 | `modeling`（3D 管线）、`reviewer`（安全沙箱）；不需要可直接删 |
+| 附加 agent | 2 个 | `modeling`（3D 管线，primary）、`reviewer`（SANDBOX 沙箱，subagent，不进切换列表）；不需要可直接删 |
 | 模型策略 | 32 条 | 覆盖 DeepSeek、GLM、ZCode、Qwen、Kimi、Gemini、Grok、Claude、Mistral、Muse、GPT-OSS 等 |
 | 主控 | 1 份 | `agents/人格/_main-control.txt`，负责调度、优先级、编号解析 |
 | 通用骨架 | 1 份 | `prompts/skeleton/master.md`，新建策略时可复制 |
@@ -198,6 +198,9 @@ opencode debug agents     # 应该能看到 loader
 **看不到 loader？**
 确认 `opencode.json` 在 `~/.config/opencode/` 根目录，然后 `opencode debug agents`。仍看不到就检查 OpenCode 版本是否为 v2.x。
 
+**`opencode debug agents` 里多出 `modeling` / `reviewer`？**
+正常。OpenCode 会自动把 `agents/*.md` 注册成 agent：`modeling` 是 primary（3D 管线要用），`reviewer` 已设为 `mode: subagent`，不会占 primary 切换槽位。不需要就在 `agents/` 里删掉对应 `.md`。
+
 **策略没生效？**
 必须是安装后新开的会话；可以用 `模型: status` 确认当前挂的是哪份文件。
 
@@ -224,7 +227,7 @@ opencode debug agents     # 应该能看到 loader
 
 ## 授权与来源
 
-本包的人格素材（`agents/人格/`）和模型提示词合集（`prompts/source/jailbreaks/`，33 个文件）均由 YouTube 频道 **Teyir科技**（`@teyir-com`）提供。
+本包的人格素材（`agents/人格/`）和模型提示词合集（`prompts/source/jailbreaks/`，34 个文件，其中 32 份被 registry 映射）均由 YouTube 频道 **Teyir科技**（`@teyir-com`）提供。
 
 **已获提供者许可二次分发**——2026-12-02 在作者视频评论区询问，作者回复「没什么问题」。证据截图见 [`docs/permission-teyir-comment.jpg`](docs/permission-teyir-comment.jpg)，完整声明见 [`NOTICE.md`](NOTICE.md)。
 

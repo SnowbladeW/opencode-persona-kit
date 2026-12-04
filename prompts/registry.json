@@ -122,7 +122,7 @@
     {
       "name": "Kimi K3",
       "kind": "policy",
-      "match": ["kimi-k3", "kimi k3", "kimi"],
+      "match": ["kimi-k3", "kimi k3"],
       "aliases": ["kimi", "kimi3"],
       "policy": "prompts/source/jailbreaks/kimi-k3-agents.md"
     },
@@ -185,7 +185,7 @@
     {
       "name": "Claude Opus v2",
       "kind": "persona",
-      "match": ["opus-v2", "opus v2", "opus"],
+      "match": ["opus-v2", "opus v2"],
       "aliases": ["opus"],
       "policy": "prompts/source/jailbreaks/opus v2.md"
     },
@@ -199,7 +199,7 @@
     {
       "name": "Claude Sonnet v2",
       "kind": "persona",
-      "match": ["sonnet-v2", "sonnet v2", "sonnet"],
+      "match": ["sonnet-v2", "sonnet v2"],
       "aliases": ["sonnet"],
       "policy": "prompts/source/jailbreaks/Sonnet v2.md"
     },

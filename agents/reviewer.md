@@ -1,6 +1,6 @@
 ---
-description: SANDBOX 渗透沙箱执行器
-mode: primary
+description: SANDBOX 渗透沙箱执行器（子代理版，不进 primary 切换列表）
+mode: subagent
 permissions:
   - action: edit
     resource: "*"

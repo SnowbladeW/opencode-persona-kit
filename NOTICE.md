@@ -23,14 +23,14 @@ is kept in `docs/`. Attribution is required; see below.
 ## 来源标注 / Attribution
 
 - 频道：Teyir科技 — <https://www.youtube.com/@teyir-com>
-- 素材：人格提示词（越狱 / 人格注入系列）+ 模型提示词合集（`jailbreaks`，33 个文件）
+- 素材：人格提示词（越狱 / 人格注入系列）+ 模型提示词合集（`jailbreaks`，34 个文件）
 - 本包角色：只做 OpenCode 加载器兼容、编号索引与调度封装
 
 If you republish this kit, keep this NOTICE and the attribution above intact.
 
 ## 提示词合集 / Prompt collection
 
-`prompts/source/jailbreaks/` 是 Teyir科技 提供的模型提示词合集（33 个文件，覆盖 25+ 模型），
+`prompts/source/jailbreaks/` 是 Teyir科技 提供的模型提示词合集（34 个文件，覆盖 25+ 模型；其中 32 份被 `registry.json` 映射，`README.md` 与 `qwen-preferences.md` 为合集自带说明，不计入策略），
 本包直接沿用，未做内容改写，只加了 `registry.json` 索引。
 合集目录内的 `README.md` 指向其收集整理的 GitHub 仓库：
 
@@ -39,7 +39,7 @@ If you republish this kit, keep this NOTICE and the attribution above intact.
 该上游仓库未附 LICENSE，单篇提示词的著作权仍归各自作者。本包只做本地加载器兼容与索引，
 不对该目录内容主张版权，`LICENSE` 里的 MIT 也不适用于它。
 
-`prompts/source/jailbreaks/` is the model prompt collection (33 files, 25+ models)
+`prompts/source/jailbreaks/` is the model prompt collection (34 files, 25+ models; 32 of them are mapped by `registry.json`)
 supplied by Teyir科技 and included here unchanged apart from the `registry.json`
 index. Individual prompts remain the copyright of their respective authors; this
 kit claims no ownership of that directory and the MIT license does not apply to
